@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Different Types of Tables</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="tablestyle.css" />
+  </head>
+  <body>
+    <!-- ============================================================
+         TABLE 1 — EMPLOYEE PAYROLL
+    ============================================================ -->
+    <section class="table-card">
+      <div class="section-badge">Table 01 · Striped + Hover</div>
+      <h1>🏢 Employee Payroll Register</h1>
+      <p class="desc">
+        Alternating stripe rows with hover highlight. Status badges for payment
+        tracking. Perfect for HR dashboards.
+      </p>
+      <div class="table-wrap">
+        <table class="t1">
+          <thead>
+            <tr>
+              <th>Emp Id</th>
+              <th>Employee Name</th>
+              <th>Department</th>
+              <th>Designation</th>
+              <th>Basic (₹)</th>
+              <th>Allowance (₹)</th>
+              <th>Deduction (₹)</th>
+              <th>Net Pay (₹)</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tr>
+            <td>EMP001</td>
+            <td>Arjun Sharma</td>
+            <td>Engineering</td>
+            <td>Sr. Developer</td>
+            <td>85,000</td>
+            <td>12,000</td>
+            <td>8,500</td>
+            <td>88,500</td>
+            <td><span class="badge-green">Paid</span></td>
+          </tr>
+          <tr>
+            <td>EMP002</td>
+            <td>Priya Nair</td>
+            <td>Marketing</td>
+            <td>Brand Manager</td>
+            <td>72,000</td>
+            <td>9,000</td>
+            <td>7,200</td>
+            <td>73,800</td>
+            <td><span class="badge-green">Paid</span></td>
+          </tr>
+          <tr>
+            <td>EMP003</td>
+            <td>Rahul Verma</td>
+            <td>Finance</td>
+            <td>CFO Analyst</td>
+            <td>95,000</td>
+            <td>15,000</td>
+            <td>9,500</td>
+            <td>1,00,500</td>
+            <td><span class="badge-yellow">Pending</span></td>
+          </tr>
+          <tr>
+            <td>EMP004</td>
+            <td>Sneha Patel</td>
+            <td>HR</td>
+            <td>HR Executive</td>
+            <td>55,000</td>
+            <td>7,000</td>
+            <td>5,500</td>
+            <td>56,500</td>
+            <td><span class="badge-green">Paid</span></td>
+          </tr>
+          <tr>
+            <td>EMP005</td>
+            <td>Dev Kumar</td>
+            <td>Design</td>
+            <td>UI/UX Lead</td>
+            <td>78,000</td>
+            <td>10,000</td>
+            <td>7,800</td>
+            <td>80,200</td>
+            <td><span class="badge-red">On Hold</span></td>
+          </tr>
+          <tr>
+            <td>EMP006</td>
+            <td>Ananya Iyer</td>
+            <td>Engineering</td>
+            <td>QA Engineer</td>
+            <td>62,000</td>
+            <td>8,000</td>
+            <td>6,200</td>
+            <td>63,800</td>
+            <td><span class="badge-green">Paid</span></td>
+          </tr>
+          <tr>
+            <td>EMP007</td>
+            <td>Karan Mehta</td>
+            <td>Sales</td>
+            <td>Sales Head</td>
+            <td>90,000</td>
+            <td>20,000</td>
+            <td>9,000</td>
+            <td>1,01,000</td>
+            <td><span class="badge-yellow">Pending</span></td>
+          </tr>
+        </table>
+      </div>
+    </section>
+  </body>
+</html>
+
+  <!-- ============================================================
+         TABLE 2 — PRODUCT INVENTORY
+    ============================================================ -->
+    <section id="t2" class="table-card">
+      <div class="section-badge">Table 02 · Bordered + Progress Bar</div>
+      <h1>📦 Product Inventory Dashboard</h1>
+      <p class="desc">Full-border table with inline progress bars to visualize stock levels. Color-coded quantity status.</p>
+      <div class="table-wrap">
+        <table class="t2">
+          <thead>
+            <tr>
+              <th>SKU</th><th>Product Name</th><th>Category</th>
+              <th>Unit Price</th><th>Stock Qty</th><th>Stock Level</th>
+              <th>Warehouse</th><th>Reorder?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>SKU-1021</td><td>Wireless Headphones</td><td>Electronics</td><td>$129.99</td>
+              <td class="stock-hi">842</td>
+              <td><div class="progress-wrap"><div class="progress-bar" style="width:84%;background:#34d399"></div></div></td>
+              <td>Zone A-3</td><td style="color:#34d399;font-weight:700">No</td>
+            </tr>
+            <tr>
+              <td>SKU-2047</td><td>Yoga Mat Premium</td><td>Fitness</td><td>$34.50</td>
+              <td class="stock-lo">38</td>
+              <td><div class="progress-wrap"><div class="progress-bar" style="width:14%;background:#f87171"></div></div></td>
+              <td>Zone B-1</td><td style="color:#f87171;font-weight:700">YES ⚠</td>
+            </tr>
+            <tr>
+              <td>SKU-3089</td><td>Stainless Water Bottle</td><td>Lifestyle</td><td>$22.00</td>
+              <td class="stock-mid">215</td>
+              <td><div class="progress-wrap"><div class="progress-bar" style="width:42%;background:#fbbf24"></div></div></td>
+              <td>Zone C-7</td><td style="color:#fbbf24;font-weight:700">Soon</td>
+            </tr>
+            <tr>
+              <td>SKU-4112</td><td>Gaming Keyboard RGB</td><td>Electronics</td><td>$89.00</td>
+              <td class="stock-hi">560</td>
+              <td><div class="progress-wrap"><div class="progress-bar" style="width:70%;background:#34d399"></div></div></td>
+              <td>Zone A-1</td><td style="color:#34d399;font-weight:700">No</td>
+            </tr>
+            <tr>
+              <td>SKU-5203</td><td>Leather Office Chair</td><td>Furniture</td><td>$310.00</td>
+              <td class="stock-lo">12</td>
+              <td><div class="progress-wrap"><div class="progress-bar" style="width:6%;background:#f87171"></div></div></td>
+              <td>Zone D-2</td><td style="color:#f87171;font-weight:700">YES ⚠</td>
+            </tr>
+            <tr>
+              <td>SKU-6310</td><td>4K Webcam</td><td>Electronics</td><td>$74.99</td>
+              <td class="stock-mid">188</td>
+              <td><div class="progress-wrap"><div class="progress-bar" style="width:37%;background:#fbbf24"></div></div></td>
+              <td>Zone A-5</td><td style="color:#fbbf24;font-weight:700">Soon</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+<!-- ============================================================
+         TABLE 3 — ACADEMIC GRADES
+    ============================================================ -->
+    <section id="t3" class="table-card">
+      <div class="section-badge">Table 03 · Color-coded Grade Cells</div>
+      <h1>🎓 Academic Grade Report Card</h1>
+      <p class="desc">Detached row spacing with colored grade badges. Great for school or university result portals.</p>
+      <div class="table-wrap">
+        <table class="t3">
+          <thead>
+            <tr>
+              <th>Student</th><th>Roll No</th><th>Math</th><th>Science</th>
+              <th>English</th><th>History</th><th>CS</th><th>Total</th><th>Grade</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Aakash Tiwari</td><td>2401</td><td>95</td><td>92</td><td>88</td><td>85</td><td>98</td><td>458</td><td><span class="grade-A">A+</span></td></tr>
+            <tr><td>Meera Pillai</td><td>2402</td><td>78</td><td>82</td><td>74</td><td>79</td><td>85</td><td>398</td><td><span class="grade-B">B+</span></td></tr>
+            <tr><td>Rohan Desai</td><td>2403</td><td>65</td><td>70</td><td>68</td><td>72</td><td>60</td><td>335</td><td><span class="grade-C">C</span></td></tr>
+            <tr><td>Isha Kapoor</td><td>2404</td><td>90</td><td>88</td><td>95</td><td>91</td><td>93</td><td>457</td><td><span class="grade-A">A+</span></td></tr>
+            <tr><td>Yash Gupta</td><td>2405</td><td>52</td><td>48</td><td>55</td><td>60</td><td>50</td><td>265</td><td><span class="grade-D">D</span></td></tr>
+            <tr><td>Divya Reddy</td><td>2406</td><td>81</td><td>79</td><td>83</td><td>77</td><td>88</td><td>408</td><td><span class="grade-B">B+</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TABLE 4 — FLIGHT SCHEDULE
+    ============================================================ -->
+    <section id="t4" class="table-card">
+      <div class="section-badge">Table 04 · Dark Minimal + Status</div>
+      <h1>✈️ International Flight Schedule</h1>
+      <p class="desc">Clean dark-minimal style with airline color dots, route arrows, and real-time-style status indicators.</p>
+      <div class="table-wrap">
+        <table class="t4">
+          <thead>
+            <tr>
+              <th>Flight</th><th>Airline</th><th>Route</th><th>Departure</th>
+              <th>Arrival</th><th>Duration</th><th>Class</th><th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>AI-202</td>
+              <td><div class="airline"><div class="airline-dot" style="background:#f97316"></div>Air India</div></td>
+              <td>DEL <span class="route-arrow">→</span> LHR</td>
+              <td>06:30 AM</td><td>11:45 AM</td><td>9h 15m</td><td>Business</td>
+              <td><span class="status-ontime">● On Time</span></td>
+            </tr>
+            <tr>
+              <td>EK-512</td>
+              <td><div class="airline"><div class="airline-dot" style="background:#e11d48"></div>Emirates</div></td>
+              <td>BOM <span class="route-arrow">→</span> DXB</td>
+              <td>09:15 AM</td><td>11:30 AM</td><td>3h 15m</td><td>Economy</td>
+              <td><span class="status-delayed">⚠ Delayed 45m</span></td>
+            </tr>
+            <tr>
+              <td>SQ-447</td>
+              <td><div class="airline"><div class="airline-dot" style="background:#fbbf24"></div>Singapore Air</div></td>
+              <td>SIN <span class="route-arrow">→</span> JFK</td>
+              <td>11:50 AM</td><td>07:20 PM</td><td>18h 30m</td><td>First</td>
+              <td><span class="status-ontime">● On Time</span></td>
+            </tr>
+            <tr>
+              <td>LH-763</td>
+              <td><div class="airline"><div class="airline-dot" style="background:#3b82f6"></div>Lufthansa</div></td>
+              <td>FRA <span class="route-arrow">→</span> ORD</td>
+              <td>02:10 PM</td><td>05:30 PM</td><td>10h 20m</td><td>Economy</td>
+              <td><span class="status-cancel">✕ Cancelled</span></td>
+            </tr>
+            <tr>
+              <td>QF-009</td>
+              <td><div class="airline"><div class="airline-dot" style="background:#ef4444"></div>Qantas</div></td>
+              <td>SYD <span class="route-arrow">→</span> LAX</td>
+              <td>04:45 PM</td><td>10:50 AM</td><td>15h 05m</td><td>Business</td>
+              <td><span class="status-ontime">● On Time</span></td>
+            </tr>
+            <tr>
+              <td>TK-001</td>
+              <td><div class="airline"><div class="airline-dot" style="background:#10b981"></div>Turkish Air</div></td>
+              <td>IST <span class="route-arrow">→</span> CDG</td>
+              <td>07:30 PM</td><td>09:45 PM</td><td>4h 15m</td><td>Economy</td>
+              <td><span class="status-delayed">⚠ Delayed 20m</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TABLE 5 — CRYPTO TRACKER
+    ============================================================ -->
+    <section id="t5" class="table-card">
+      <div class="section-badge">Table 05 · Live Crypto Style</div>
+      <h1>📈 Cryptocurrency Price Tracker</h1>
+      <p class="desc">Finance-inspired table with sparkline mini-charts, percentage change indicators, and market cap data.</p>
+      <div class="table-wrap">
+        <table class="t5">
+          <thead>
+            <tr>
+              <th>#</th><th>Coin</th><th>Price (USD)</th><th>24h Change</th>
+              <th>Market Cap</th><th>Volume (24h)</th><th>7D Chart</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="color:#94a3b8;font-weight:600">1</td>
+              <td><div style="display:flex;align-items:center;gap:10px"><span class="coin-icon" style="background:#f7931a20;color:#f7931a">₿</span><div><div style="font-weight:700;color:#e2e8f0">Bitcoin</div><div style="font-size:.72rem;color:#64748b">BTC</div></div></div></td>
+              <td style="font-weight:700">$67,432.18</td>
+              <td class="up">▲ +3.24%</td>
+              <td>$1.32T</td><td>$38.4B</td>
+              <td><div class="sparkline"><span class="spark-up" style="height:40%"></span><span class="spark-up" style="height:55%"></span><span class="spark-up" style="height:48%"></span><span class="spark-up" style="height:70%"></span><span class="spark-up" style="height:62%"></span><span class="spark-up" style="height:85%"></span><span class="spark-up" style="height:100%"></span></div></td>
+            </tr>
+            <tr>
+              <td style="color:#94a3b8;font-weight:600">2</td>
+              <td><div style="display:flex;align-items:center;gap:10px"><span class="coin-icon" style="background:#62688f20;color:#a0b3f5">Ξ</span><div><div style="font-weight:700;color:#e2e8f0">Ethereum</div><div style="font-size:.72rem;color:#64748b">ETH</div></div></div></td>
+              <td style="font-weight:700">$3,541.77</td>
+              <td class="down">▼ -1.08%</td>
+              <td>$426.7B</td><td>$18.2B</td>
+              <td><div class="sparkline"><span class="spark-down" style="height:90%"></span><span class="spark-down" style="height:75%"></span><span class="spark-down" style="height:85%"></span><span class="spark-down" style="height:60%"></span><span class="spark-down" style="height:70%"></span><span class="spark-down" style="height:55%"></span><span class="spark-down" style="height:40%"></span></div></td>
+            </tr>
+            <tr>
+              <td style="color:#94a3b8;font-weight:600">3</td>
+              <td><div style="display:flex;align-items:center;gap:10px"><span class="coin-icon" style="background:#26a17b20;color:#26a17b">$</span><div><div style="font-weight:700;color:#e2e8f0">Tether</div><div style="font-size:.72rem;color:#64748b">USDT</div></div></div></td>
+              <td style="font-weight:700">$1.00</td>
+              <td class="up">▲ +0.01%</td>
+              <td>$114.2B</td><td>$72.5B</td>
+              <td><div class="sparkline"><span class="spark-up" style="height:50%"></span><span class="spark-up" style="height:50%"></span><span class="spark-up" style="height:51%"></span><span class="spark-up" style="height:50%"></span><span class="spark-up" style="height:50%"></span><span class="spark-up" style="height:49%"></span><span class="spark-up" style="height:50%"></span></div></td>
+            </tr>
+            <tr>
+              <td style="color:#94a3b8;font-weight:600">4</td>
+              <td><div style="display:flex;align-items:center;gap:10px"><span class="coin-icon" style="background:#f0b90b20;color:#f0b90b">B</span><div><div style="font-weight:700;color:#e2e8f0">BNB</div><div style="font-size:.72rem;color:#64748b">BNB</div></div></div></td>
+              <td style="font-weight:700">$584.30</td>
+              <td class="up">▲ +2.15%</td>
+              <td>$85.3B</td><td>$2.1B</td>
+              <td><div class="sparkline"><span class="spark-up" style="height:45%"></span><span class="spark-up" style="height:60%"></span><span class="spark-up" style="height:55%"></span><span class="spark-up" style="height:72%"></span><span class="spark-up" style="height:80%"></span><span class="spark-up" style="height:90%"></span><span class="spark-up" style="height:100%"></span></div></td>
+            </tr>
+            <tr>
+              <td style="color:#94a3b8;font-weight:600">5</td>
+              <td><div style="display:flex;align-items:center;gap:10px"><span class="coin-icon" style="background:#9945ff20;color:#9945ff">◎</span><div><div style="font-weight:700;color:#e2e8f0">Solana</div><div style="font-size:.72rem;color:#64748b">SOL</div></div></div></td>
+              <td style="font-weight:700">$172.84</td>
+              <td class="down">▼ -4.62%</td>
+              <td>$76.8B</td><td>$5.7B</td>
+              <td><div class="sparkline"><span class="spark-down" style="height:100%"></span><span class="spark-down" style="height:88%"></span><span class="spark-down" style="height:75%"></span><span class="spark-down" style="height:80%"></span><span class="spark-down" style="height:65%"></span><span class="spark-down" style="height:55%"></span><span class="spark-down" style="height:40%"></span></div></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
