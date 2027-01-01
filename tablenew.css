@@ -1,0 +1,94 @@
+/* Palette: a late-night listening room */
+:root {
+    --bg: #b9afd0;
+    --surface: #281b45;
+    --line: #443366;
+    --text: #f3edff;
+    --muted: #b9a8d9;
+    --accent: #ffb454;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    min-height: 100vh;
+    box-sizing: border-box;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    font-size: 22px;
+    text-align: center;
+   
+}
+
+h2 {
+    color: rgba(0, 0, 0, 0.523);
+    font-size: 1.4rem;
+    margin: 16px 0 4px;
+}
+
+.desc {
+    color: var(--muted);
+    font-style: italic;
+    font-size: 1rem;
+    margin: 0 0 28px;
+}
+
+.music-table {
+    max-width: 720px;
+    margin: 0 auto;
+    overflow-x: auto;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 1rem;
+}
+
+th, td {
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--line);
+}
+
+th {
+    background: #ed2020;   /* matches your red "M" */
+    color: #fff;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:nth-child(even) td {
+    background: #30214f;
+}
+
+tr:hover td {
+    background: #c3d21d;
+     transition: 2s;
+}
+
+.badge-green,
+.badge-yellow,
+.badge-red {
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.badge-green  { background: #b8f2cb; color: #0f5129; }
+.badge-yellow { background: #ffe59a; color: #664800; }
+.badge-red    { background: #ffc2bc; color: #8a1409; }
+
+.footer{
+    color: rgba(34, 49, 38, 0);
+
+}

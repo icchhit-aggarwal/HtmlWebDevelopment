@@ -1,65 +1,278 @@
 <!-- <!DOCTYPE html>
 <html lang="en">
-    <head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Different types of table</title>
+    <link rel="stylesheet" href="baiscs.css">
 
-        <meta charset=UTF-8>
-        <meta name="viewport" content="width=device-width,initial-scale=1.0">
-        <TITLE>NEW WEB</TITLE>
-    </head>
-    <BODY>
-        <h1>THIS IS HYPER TEXT MARKUP LANGUAGE</h1>
-        <P1>HTML is used to develop webpages as well as websites<br>hello anthony gonsalwis</P1>
-        <h2>Contains Elements like</h2>
-        
-            <ul>
-                <li>CSS for styling and decoration of webpage.</li>
-                <li>Javascript which is used for intractivity of page or site</li>
-        </ul>
+</head>
+<body>
+    <section class="card-table">
+        <div class="section-badge">table 01 Stiped + hover</div>
+        <span style="color:rgb(237, 56, 32); font-family: cursive; font-size: 50px;">🏤E</span><span style="color:aquamarine; font-family:cursive;">mployee Payroll Register </span>
+        <p class="desc">
+             Alternating stripe rows with hover highlight. Status badges for payment
+        tracking. Perfect for HR dashboards.
+        </p>
+        <div class="table-wrap">
+            <table class="t1">
+                <thead>
+                    <tr>
+                        
+                     <th>Emp Id</th>
+                    <th>Employee Name</th>
+                    <th>Department</th>
+                    <th>Designation</th>
+                    <th>Basic (₹)</th>
+                    <th>Allowance (₹)</th>
+                    <th>Deduction (₹)</th>
+                    <th>Net Pay (₹)</th>
+                    <th>Status</th>
+                    </tr>
+                </thead>
+                <tr>
+                    <td>EMP001</td>
+                    <td>Arjun Sharma</td>
+                    <td>Engineering</td>
+                    <td>Sr. Developer</td>
+                    <td>85,000</td>
+                    <td>12,000</td>
+                    <td>8,500</td>
+                    <td>88,500</td>
+                    <td><span class="badge-green">Paid</span></td>
+                </tr>
+                <tr>
+                    <td>EMP002</td>
+                    <td>Priya Nair</td>
+                    <td>Marketing</td>
+                    <td>Brand Manager</td>
+                    <td>72,000</td>
+                    <td>9,000</td>
+                    <td>7,200</td>
+                    <td>73,800</td>
+                    <td><span class="badge-green">Paid</span></td>
+                </tr>
+                <tr>
+                    <td>EMP003</td>
+                    <td>Rahul Verma</td>
+                    <td>Finance</td>
+                    <td>CFO Analyst</td>
+                    <td>95,000</td>
+                    <td>15,000</td>
+                    <td>9,500</td>
+                    <td>1,00,500</td>
+                    <td><span class="badge-yellow">Pending</span></td>
+                </tr>
+                <tr>
+                    <td>EMP004</td>
+                    <td>Sneha Patel</td>
+                    <td>HR</td>
+                    <td>HR Executive</td>
+                    <td>55,000</td>
+                    <td>7,000</td>
+                    <td>5,500</td>
+                    <td>56,500</td>
+                    <td><span class="badge-green">Paid</span></td>
+                </tr>
+                <tr>
+                    <td>EMP005</td>
+                    <td>Dev Kumar</td>
+                    <td>Design</td>
+                    <td>UI/UX Lead</td>
+                    <td>78,000</td>
+                    <td>10,000</td>
+                    <td>7,800</td>
+                    <td>80,200</td>
+                    <td><span class="badge-red">On Hold</span></td>
+                </tr>
+                <tr>
+                    <td>EMP006</td>
+                    <td>Ananya Iyer</td>
+                    <td>Engineering</td>
+                    <td>QA Engineer</td>
+                    <td>62,000</td>
+                    <td>8,000</td>
+                    <td>6,200</td>
+                    <td>63,800</td>
+                    <td><span class="badge-green">Paid</span></td>
+                </tr>
+                <tr>
+                    <td>EMP007</td>
+                    <td>Karan Mehta</td>
+                    <td>Sales</td>
+                    <td>Sales Head</td>
+                    <td>90,000</td>
+                    <td>20,000</td>
+                    <td>9,000</td>
+                    <td>1,01,000</td>
+                    <td><span class="badge-yellow">Pending</span></td>
+                </tr>
+            </table>
+        </div>
+    </section>
+    
+</body>
+</html> -->
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+.product-compare-table {
+width: 100%;
+border-collapse: collapse;
+margin: 30px 0;
+box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+background-color: white;
+}
+.product-compare-table caption {
+font-size: 1.4em;
+font-weight: bold;
+margin-bottom: 15px;
+color: #333;
+}
+.product-compare-table th, .product-compare-table td {
+border: 1px solid #e0e0e0;
+padding: 12px 15px;
+text-align: left;
+}
+.product-compare-table thead th {
+background-color: #007bff;
+color: white;
+text-align: center;
+font-size: 1.1em;
+}
+.product-compare-table tbody th { /* Row headers */
+background-color: #f8f9fa;
+font-weight: bold;
+color: #555;
+white-space: nowrap; /* Prevent row headers from wrapping too much */
+}
+.product-compare-table tbody td {
+text-align: center;
+}
+.product-compare-table tbody tr:nth-child(even) {
+background-color: #f2f2f2;
+}
+.product-compare-table tbody tr:hover {
+background-color: #e9ecef;
+}
+.product-compare-table tfoot td {
+background-color: #f8f9fa;
+font-weight: bold;
+padding: 15px;
+text-align: right;
+border-top: 2px solid #007bff;
+}
+.highlight {
+background-color: #d4edda !important; /* Specific highlight for a cell */
+font-weight: bold;
+color: #155724;
+}
+</style>
+</head>
+<body>
+<h2>E-commerce: Compare Smartphones</h2>
+<table class="product-compare-table">
+<caption>Smartphone Comparison Chart</caption>
+<thead>
+<tr>
+<th scope="col" rowspan="2">Feature</th>
+<th scope="col" colspan="2">Model A (Standard)</th>
+<th scope="col" colspan="2">Model B (Premium)</th>
+</tr>
+<tr>
+<th scope="col">Details</th>
+<th scope="col">Rating</th>
+<th scope="col">Details</th>
+<th scope="col">Rating</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Display Size</th>
+<td>6.1 inches</td>
+<td>4/5</td>
+<td>6.7 inches</td>
+<td>5/5</td>
+</tr>
+<tr>
+<th scope="row">Camera (Rear)</th>
+<td>Dual 12MP</td>
+<td>4/5</td>
+<td>Triple 48MP</td>
+<td>5/5</td>
+</tr>
+<tr>
+<th scope="row">Battery Life</th>
+<td>Up to 18 hrs</td>
+<td>4/5</td>
+<td>Up to 25 hrs</td>
+<td>5/5</td>   
+</tr>
+<tr>
+<th scope="row">Storage</th>
+<td>128 GB</td>
+<td>3/5</td>
+<td>256 GB</td>
+<td>4/5</td>
+</tr>
+<tr>
+<th scope="row">Price</th>
+<td colspan="2">$799</td>
+<td colspan="2" class="highlight">$1099</td>
+</tr>
+</tbody>
+<tfoot>
+<tr>
+<td colspan="5">Prices are indicative and may vary.</td>
+</tr>
+</tfoot>
+</table>
+</body>
+</html> -->
 
-        <h6>hello</h6>
-        <dl>
-        <dt>HTML</dt>
-        <dd>HyperText Markup Language</dd>
-        <dt>CSS</dt>
-        <dd>Cascading Style Sheets</dd>
-        </dl>
-       <p2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi perferendis enim beatae tempore optio, aut dolore sequi deserunt voluptates similique harum! Maxime doloremque ipsam, qui aliquam sint cupiditate quos in molestiae quae quibusdam voluptatum beatae maiores modi excepturi, rem porro, obcaecati atque perspiciatis corporis quisquam dolorum adipisci quasi vitae. Voluptatibus quasi magni, aliquam, praesentium, cum ex inventore repellendus doloribus illum quas rem minus aperiam? Temporibus totam iure, ea minima eum earum eveniet mollitia, itaque ad quas reprehenderit, non porro aut sit quisquam vero cumque! Id mollitia quia sequi tempore repellat? Praesentium, optio sint. Odit quia, rem corporis voluptas quo expedita!</p2>
-       <br>
-       <a href="https://www.google.com" target="_blank">Visit Google</a>
-       <ol>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JAVASCRIPT</li>
-       </hr>
-       <div style="background-color:red;color:white;width:100px;height:100px;text-align:center;line-height:100px;">HELLO</div>
 
-       <img src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41+IyBH6eOL._MCnd_AC_.jpg" target="_blank" alt="shoe from amazon" width="100px" height="100px">
-       <img src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41+IyBH6eOL._MCnd_AC_.jpg" target="_blank" alt="shoe from amazon" width="100px" height="100px">
-       <img src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41+IyBH6eOL._MCnd_AC_.jpg" target="_blank" alt="shoe from amazon" width="100px" height="100px">
-       <br>
-        <span style="color:blue; font-family: cursive; font-size: 50px;">H</span>elloooo
-    </BODY> 
-    </html>
-
-
-
-
-    <img src="image.jpg" alt="Description"> -->
-
-
-<!-- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
-    <head>
 
-        <meta charset=UTF-8>
-        <meta name="viewport" content="width=device-width,initial-scale=1.0">
-        <TITLE>NEW WEB</TITLE>
-    </head>
-    <body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="baiscs.css">
 
+</head>
 
-    </body> -->
+<body>
+    <h2><em>this is for tetsting and formating</em></h2> <!-- em function for itelics -->
+    <p>
+        <strong>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, totam ratione ex omnis, architecto ipsam
+            nobis aperiam cumque harum at quidem corrupti pariatur tempore, eveniet dolorum alias sunt obcaecati!
+            Obcaecati!
 
-    dt= data term
-    dd= data description
-    dl= description list
+        </strong>
+    </p>
+    <h3>
+        this is text
+        <mark style="background-color: coral"><del><ins>formatting</ins></del></mark>
+        <!--here del and ins used for correction representation on the word formatting-->
+    </h3>
+    <h3>
+        Hello my name is <small>binod</small>                                                 <!--small used to make words smaller than h3-->
+    </h3>
+    <h3>H <sub>2</sub>o</h3>                                                                 <!--sub used to put in base like for h2o o2 etc-->
+    <h3>a<sup>2</sup>+ b<sup>2</sup> = a<sup>2</sup> + b<sup>2</sup></h3>                     <!--sub for base sup for power-->
+    <blockquote>
+        <q>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum earum sint rerum impedit, nemo ipsam odit ad          <!--q used krne se double qoutation or blockquote to represent quote is written -->
+            laudantium, necessitatibus repudiandae ipsa cupiditate. Voluptas quidem voluptates, exercitationem
+            voluptatum eos dicta aliquam.
+        </q>
+    </blockquote>
+</body>
+
+</html>
